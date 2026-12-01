@@ -1,0 +1,36 @@
+{
+  "sensors": [
+    {
+      "id": "SENSOR_001",
+      "pressure": 2.4,
+      "temperature": 28.0,
+      "rssi": -55,
+      "batteryLevel": 96,
+      "serialNumber": "SN-2026-0001"
+    },
+    {
+      "id": "SENSOR_002",
+      "pressure": 2.45,
+      "temperature": 30.0,
+      "rssi": -59,
+      "batteryLevel": 85,
+      "serialNumber": "SN-2026-0002"
+    },
+    {
+      "id": "SENSOR_003",
+      "pressure": 2.5,
+      "temperature": 32.0,
+      "rssi": -89,
+      "batteryLevel": 74,
+      "serialNumber": "SN-2026-0003"
+    },
+    {
+      "id": "SENSOR_004",
+      "pressure": 2.55,
+      "temperature": 34.0,
+      "rssi": -67,
+      "batteryLevel": 18,
+      "serialNumber": "SN-2026-0004"
+    }
+  ]
+}
